@@ -26,48 +26,31 @@ Rust / C# / Python で、数値計算・科学計算、デスクトップアプ�
   <img alt="C" src="https://skillicons.dev/icons?i=c&theme=light" width="48" height="48">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dart&theme=dark">
-  <img alt="Dart" src="https://skillicons.dev/icons?i=dart&theme=light" width="48" height="48">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter&theme=dark">
-  <img alt="Flutter" src="https://skillicons.dev/icons?i=flutter&theme=light" width="48" height="48">
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark">
   <img alt="TypeScript" src="https://skillicons.dev/icons?i=ts&theme=light" width="48" height="48">
 </picture>
 
 ## 🔬 Numerical & Scientific Computing
 
-- [convx](https://github.com/YUKIKEDA/convx)(開発中): Rust の幾何計算ライブラリ。Qhull に相当する Rust 実装が見当たらないので作っています。
-- [interpx](https://github.com/YUKIKEDA/interpx)(開発中): Rust の補間ライブラリ。SciPy の `LinearNDInterpolator` のような補間を Rust から使えるようにします。
-- [gprx](https://github.com/YUKIKEDA/gprx): Rust のガウス過程回帰ライブラリ。実務で GPR ライブラリを扱った経験をもとに、高速で拡張しやすい作りを目指しました。
-- [trumpet-morphing](https://github.com/YUKIKEDA/trumpet-morphing): トランペットの形状をモーフィングして、CAE のサロゲート学習用データセットを生成します。
-- [SimpleLinearNDInterpolator](https://github.com/YUKIKEDA/SimpleLinearNDInterpolator): Qhull を使った、C++ の N 次元線形補間ライブラリ。
+- [convx](https://github.com/YUKIKEDA/convx): 任意次元の凸包、Delaunay 三角形分割、Voronoi 図を pure Rust で計算するライブラリ。述語の厳密な符号判定により、退化入力や重複点も扱います。
+- [interpx](https://github.com/YUKIKEDA/interpx): 1変数、曲線、正則格子、散在データ向けの Rust 補間ライブラリ。並列評価とシリアライズにも対応します。
+- [gprx](https://github.com/YUKIKEDA/gprx): Rust のガウス過程回帰ライブラリ。Exact GPR、Sparse GPR、SVGP、オンライン更新、距離行列入力を扱います。
+- [cxxgpr](https://github.com/YUKIKEDA/cxxgpr): C++23 のガウス過程回帰ライブラリ。エラーを値で扱い、決定的な並列計算、複数のカーネル・最適化器・変換・永続化を備えます。
+- [cxxgpr-lite](https://github.com/YUKIKEDA/cxxgpr-lite): `cxxgpr` の実務向け軽量版。Intel oneMKL と RFP 行列に絞り、コード規模を約 50% 削減しています。
+- [barygrad](https://github.com/YUKIKEDA/barygrad): CUDA 非依存の C++23 微分可能ラスタライザ。クロスプラットフォームな CPU バックエンドと、Windows の Direct3D 12 GPU バックエンドを備えます。
 
-## 🧱 Libraries from Real-World Problems
+## 🧱 Libraries & Platforms
 
-- [Graft](https://github.com/YUKIKEDA/Graft): WPF アプリ向けの E2E テストフレームワーク。テスト対象のアプリにエージェントを組み込み、ビジュアルツリーを直接読みます。E2E テストを AI エージェントで自動化したくて作りました。
-- [Txfio](https://github.com/YUKIKEDA/Txfio): 共有フォルダ上のファイルを、コミットするまで元のファイルに触れずに書ける C# のライブラリ。クラッシュ後の復旧にも対応します。
-- [AgentBridge](https://github.com/YUKIKEDA/AgentBridge): クラウド LLM の Tool Use を、.NET のデスクトップアプリに組み込むためのライブラリ。
-- AuraORM(非公開・公開準備中): DrizzleORM のような軽量さで、NativeAOT でコンパイルできる C# の ORM。ほぼ書き終えたので、コードを整理しているところです。
+- [AuraORM](https://github.com/YUKIKEDA/AuraORM): 型安全な .NET SQL クエリビルダー。C# の型システムで不正なクエリをコンパイル時に検出し、NativeAOT とトリミングに対応します。
+- [Txfio](https://github.com/YUKIKEDA/Txfio): Windows の共有フォルダ向けトランザクションファイル I/O ライブラリ。コミットまで実ファイルを変更せず、クラッシュ後の回復にも対応します。
+- [ElasticLM](https://github.com/YUKIKEDA/ElasticLM): .NET / C / C++ アプリ向けのソフトウェアライセンス基盤。オフライン検証、デバイスアクティベーション、浮動ライセンス、管理 UI を提供します。
+- [WorkbenchUI.Wpf](https://github.com/YUKIKEDA/WorkbenchUI.Wpf): .NET 10 / WPF 向けの高密度 UI ライブラリ。外部依存なしで、テーマ、エンジニアリング向けコントロール、CAE 用サンプルを備えます。
+- [pytoolbox](https://github.com/YUKIKEDA/pytoolbox): Python の CLI とローカル Web GUI をまとめた個人用ツールボックス。ファイル操作、コード検査、生成、ネットワーク処理などのツールを提供します。
 
 ## 🖥️ Desktop Apps
 
-- [meshpad](https://github.com/YUKIKEDA/meshpad): Nastran と STL のファイルを、メモ帳のように素早く開くビューア。Windows 標準の STL ビューアが遅かったので作りました。
-- [GIMgr](https://github.com/YUKIKEDA/GIMgr)(開発中): Tauri 製の、画像生成 AI で作った画像の管理アプリ。動きますが、不具合と機能不足が残っています。
-- [flgantt](https://github.com/YUKIKEDA/flgantt)(学習): Flutter とレイヤードアーキテクチャを学ぶために作った、デスクトップ向けのガントチャート。
-- wayfinder(非公開・開発中): Windows エクスプローラーの操作性に不満があって作っている、Rust 製のファイラー。
-- NasCC(非公開・開発中): データを NAS に置き、手元のストレージをキャッシュとして使うためのクライアントアプリ。
-
-## 📝 Others
-
-- [agent-workflow](https://github.com/YUKIKEDA/agent-workflow): Cursor 向けの、開発ループ用 Agent Skills のパック。
-- [DesktopAppComparison](https://github.com/YUKIKEDA/DesktopAppComparison): デスクトップアプリのフレームワークについて、リソース消費をベンチマークで比べた検証用リポジトリ。
-- `GuideFor〜` のリポジトリは、学習のために AI で生成したドキュメントです。
-
-WPF のカスタムコントロール、OxyPlot の拡張、DiffRasterCpp(Rust で書き直す予定)、github-project-metrics などは、整理して公開できる形にしたいと考えています。
+- [meshpad](https://github.com/YUKIKEDA/meshpad): Windows 向けの軽量 STL / Nastran ビューア。単一の exe でモデルを開き、回転・パン・ズームできます。
+- [ReleaseTrackerWpf](https://github.com/YUKIKEDA/ReleaseTrackerWpf): リリース間のディレクトリ構造をスナップショット化し、追加・削除・変更を比較する WPF アプリです。
 
 ## 📊 GitHub Stats
 
